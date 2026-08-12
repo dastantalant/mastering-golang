@@ -1,0 +1,6 @@
+[submodule "algorithms/TheAlgorithms/Go"]
+	path = algorithms/TheAlgorithms/Go
+	url = https://github.com/TheAlgorithms/Go.git
+[submodule "challenges/ardanlabs.gotraining"]
+	path = challenges/ardanlabs.gotraining
+	url = https://github.com/ardanlabs/gotraining.git
